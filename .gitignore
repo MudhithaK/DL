@@ -1,0 +1,12 @@
+# Ignore trained models
+model/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Uploaded files
+static/uploads/
